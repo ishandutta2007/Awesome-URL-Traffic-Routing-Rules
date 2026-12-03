@@ -231,3 +231,12 @@ Star the repo if you find it useful!
 **Made for platform engineers, SREs, and developers who need precise, reliable URL and traffic routing.**  
 
 Let's expand open routing and reverse-proxy tooling while recognizing the global edge footprint and managed rule runtimes of leading commercial CDN platforms.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-URL-Traffic-Routing-Rules&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-URL-Traffic-Routing-Rules_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-URL-Traffic-Routing-Rules_growth.svg">
+  </picture>
+</a>
