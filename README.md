@@ -60,66 +60,66 @@ Sorted by **Company Size (Market Cap / Valuation, descending)**:
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by **GitHub Stars (descending)** within each category.
+Sorted by **GitHub_Stars (descending)** within each category.
 
 ### 🚀 Reverse Proxies & Web Servers (Core Routing Engines)
 
-- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
+- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub_Stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
   Modern open web server with automatic HTTPS—simple Caddyfile routing, `reverse_proxy`, rewrites, and powerful matcher-based rules (Apache-2.0).
 
-- **[Traefik](https://github.com/traefik/traefik)** [![GitHub stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
+- **[Traefik](https://github.com/traefik/traefik)** [![GitHub_Stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
   Cloud-native open reverse proxy and load balancer—dynamic routing from Docker/Kubernetes labels, middlewares, and rule-based routers.
 
-- **[Nginx Proxy Manager](https://github.com/jc21/nginx-proxy-manager)** [![GitHub stars](https://img.shields.io/github/stars/jc21/nginx-proxy-manager?style=social&color=white)](https://github.com/jc21/nginx-proxy-manager/stargazers)  
+- **[Nginx Proxy Manager](https://github.com/jc21/nginx-proxy-manager)** [![GitHub_Stars](https://img.shields.io/github/stars/jc21/nginx-proxy-manager?style=social&color=white)](https://github.com/jc21/nginx-proxy-manager/stargazers)  
   Docker-based reverse proxy management UI built on NGINX—easy host/path routing, SSL certificates, and access lists.
 
-- **[NGINX](https://github.com/nginx/nginx)** [![GitHub stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
+- **[NGINX](https://github.com/nginx/nginx)** [![GitHub_Stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
   High-performance open web server and reverse proxy—location blocks, rewrites, redirects, upstreams, and extensive traffic-control directives.
 
-- **[Envoy](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+- **[Envoy](https://github.com/envoyproxy/envoy)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
   Open edge and service proxy—advanced routing, filters, weighted clusters, and programmable traffic management (CNCF).
 
-- **[Pingora](https://github.com/cloudflare/pingora)** [![GitHub stars](https://img.shields.io/github/stars/cloudflare/pingora?style=social&color=white)](https://github.com/cloudflare/pingora/stargazers)  
+- **[Pingora](https://github.com/cloudflare/pingora)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudflare/pingora?style=social&color=white)](https://github.com/cloudflare/pingora/stargazers)  
   Rust-based programmable proxy framework from Cloudflare for building fast, memory-safe HTTP/1/2/3 proxies and custom routing engines.
 
-- **[nginx-proxy](https://github.com/jwilder/nginx-proxy)** [![GitHub stars](https://img.shields.io/github/stars/jwilder/nginx-proxy?style=social&color=white)](https://github.com/jwilder/nginx-proxy/stargazers)  
+- **[nginx-proxy](https://github.com/jwilder/nginx-proxy)** [![GitHub_Stars](https://img.shields.io/github/stars/jwilder/nginx-proxy?style=social&color=white)](https://github.com/jwilder/nginx-proxy/stargazers)  
   Automated NGINX reverse proxy for Docker containers—dynamically generates routing configs as containers start and stop.
 
-- **[HAProxy](https://github.com/haproxy/haproxy)** [![GitHub stars](https://img.shields.io/github/stars/haproxy/haproxy?style=social&color=white)](https://github.com/haproxy/haproxy/stargazers)  
+- **[HAProxy](https://github.com/haproxy/haproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/haproxy/haproxy?style=social&color=white)](https://github.com/haproxy/haproxy/stargazers)  
   Open high-performance load balancer and proxy—ACLs, maps, path-based routing, and fine-grained traffic decisions.
 
-- **[Apache HTTP Server](https://github.com/apache/httpd)** [![GitHub stars](https://img.shields.io/github/stars/apache/httpd?style=social&color=white)](https://github.com/apache/httpd/stargazers)  
+- **[Apache HTTP Server](https://github.com/apache/httpd)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/httpd?style=social&color=white)](https://github.com/apache/httpd/stargazers)  
   Classic open web server—`mod_rewrite`, `Alias`, `Redirect`, and rich URL manipulation for long-standing production sites.
 
-- **[Varnish Cache](https://github.com/varnishcache/varnish-cache)** [![GitHub stars](https://img.shields.io/github/stars/varnishcache/varnish-cache?style=social&color=white)](https://github.com/varnishcache/varnish-cache/stargazers)  
+- **[Varnish Cache](https://github.com/varnishcache/varnish-cache)** [![GitHub_Stars](https://img.shields.io/github/stars/varnishcache/varnish-cache?style=social&color=white)](https://github.com/varnishcache/varnish-cache/stargazers)  
   High-performance HTTP accelerator powered by VCL (Varnish Configuration Language) for programmable caching, rewrites, and backend routing.
 
 ### 🧩 Programmable / Scriptable Routing
 
-- **[Kong](https://github.com/Kong/kong)** [![GitHub stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
+- **[Kong](https://github.com/Kong/kong)** [![GitHub_Stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
   Open API gateway built on OpenResty—declarative routes, plugins, and traffic policies for APIs and microservices.
 
-- **[Apache APISIX](https://github.com/apache/apisix)** [![GitHub stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
+- **[Apache APISIX](https://github.com/apache/apisix)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
   Open cloud-native API gateway—dynamic routing, plugins, and etcd-backed configuration (Apache-2.0).
 
-- **[OpenResty](https://github.com/openresty/openresty)** [![GitHub stars](https://img.shields.io/github/stars/openresty/openresty?style=social&color=white)](https://github.com/openresty/openresty/stargazers)  
+- **[OpenResty](https://github.com/openresty/openresty)** [![GitHub_Stars](https://img.shields.io/github/stars/openresty/openresty?style=social&color=white)](https://github.com/openresty/openresty/stargazers)  
   NGINX + Lua—scriptable request handling, dynamic routing, and complex edge logic while retaining NGINX performance.
 
-- **[Tyk](https://github.com/TykTechnologies/tyk)** [![GitHub stars](https://img.shields.io/github/stars/TykTechnologies/tyk?style=social&color=white)](https://github.com/TykTechnologies/tyk/stargazers)  
+- **[Tyk](https://github.com/TykTechnologies/tyk)** [![GitHub_Stars](https://img.shields.io/github/stars/TykTechnologies/tyk?style=social&color=white)](https://github.com/TykTechnologies/tyk/stargazers)  
   Open API gateway—routes, middleware, and access policies with self-hosted and open-source cores.
 
 ### ☸️ Lightweight & Specialized Routers (Kubernetes & Edge)
 
-- **[Ingress-NGINX](https://github.com/kubernetes/ingress-nginx)** [![GitHub stars](https://img.shields.io/github/stars/kubernetes/ingress-nginx?style=social&color=white)](https://github.com/kubernetes/ingress-nginx/stargazers)  
+- **[Ingress-NGINX](https://github.com/kubernetes/ingress-nginx)** [![GitHub_Stars](https://img.shields.io/github/stars/kubernetes/ingress-nginx?style=social&color=white)](https://github.com/kubernetes/ingress-nginx/stargazers)  
   Widely used open Kubernetes ingress—annotations and rules that map paths and hosts to services.
 
-- **[Emissary-ingress](https://github.com/emissary-ingress/emissary)** [![GitHub stars](https://img.shields.io/github/stars/emissary-ingress/emissary?style=social&color=white)](https://github.com/emissary-ingress/emissary/stargazers)  
+- **[Emissary-ingress](https://github.com/emissary-ingress/emissary)** [![GitHub_Stars](https://img.shields.io/github/stars/emissary-ingress/emissary?style=social&color=white)](https://github.com/emissary-ingress/emissary/stargazers)  
   Open-source Kubernetes-native API gateway and ingress controller built on Envoy (CNCF).
 
-- **[Contour](https://github.com/projectcontour/contour)** [![GitHub stars](https://img.shields.io/github/stars/projectcontour/contour?style=social&color=white)](https://github.com/projectcontour/contour/stargazers)  
+- **[Contour](https://github.com/projectcontour/contour)** [![GitHub_Stars](https://img.shields.io/github/stars/projectcontour/contour?style=social&color=white)](https://github.com/projectcontour/contour/stargazers)  
   Open Kubernetes ingress controller built on Envoy—`HTTPProxy` CRDs for path and host routing.
 
-- **[Skipper](https://github.com/zalando/skipper)** [![GitHub stars](https://img.shields.io/github/stars/zalando/skipper?style=social&color=white)](https://github.com/zalando/skipper/stargazers)  
+- **[Skipper](https://github.com/zalando/skipper)** [![GitHub_Stars](https://img.shields.io/github/stars/zalando/skipper?style=social&color=white)](https://github.com/zalando/skipper/stargazers)  
   Open HTTP router used as Kubernetes ingress—filters, predicates, and programmable routing.
 
 ### 💡 Additional Strong Open-Source Options
@@ -170,3 +170,12 @@ Thank you for checking out **Awesome-URL-Traffic-Routing-Rules**! 🙏
 If you found this curated list helpful, please consider giving it a **⭐ Star**, **🍴 Forking** it, or **📢 Sharing** it with your team and community.
 
 ☕ You can also support my open-source work by buying me a coffee via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007).
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-URL-Traffic-Routing-Rules&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-URL-Traffic-Routing-Rules_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-URL-Traffic-Routing-Rules_growth.svg">
+  </picture>
+</a>
